@@ -2,10 +2,8 @@
 
 Building and evaluating a basic machine learning pipeline to predict whether an airline customer is satisfied or dissatisfied with their flight experience.
 
-**Author:** Su Myat Zaw (GH1057080)
-**Course:** M505 — Intro to AI and Machine Learning
-**Institution:** Gisma University of Applied Sciences
-**Date:** September 2026
+**Author:** Su Myat Zaw
+
 
 ## Problem
 
