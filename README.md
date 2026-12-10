@@ -52,11 +52,13 @@ Recommended priorities: upgrade in-flight entertainment, invest in seat comfort 
 
 ## How to view
 
-Open `airline-customer-satisfaction.html` in a browser to read the full notebook with code, tables, and charts.
+👉 [View the notebook in your browser](https://htmlpreview.github.io/?https://github.com/Sumyatzaw/airline-customer-satisfaction-ml/blob/main/airline-customer-satisfaction.html) — this renders the full notebook with code, tables, and charts.
+
+Note: if you click the file in the repo file list above, GitHub shows the HTML code, not the rendered page. Use the link above, or download the file and open it locally.
 
 ## Files
 
 | File | Description |
 | --- | --- |
-| `airline-customer-satisfaction.html` | Full Jupyter notebook, exported as HTML |
-| `README.md` | This overview |
+| [airline-customer-satisfaction.html](https://github.com/Sumyatzaw/airline-customer-satisfaction-ml/blob/main/airline-customer-satisfaction.html) | Full Jupyter notebook, exported as HTML |
+| [README.md](https://github.com/Sumyatzaw/airline-customer-satisfaction-ml/blob/main/README.md) | This overview |
